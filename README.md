@@ -8,6 +8,7 @@ My LeetCode solutions in C++, organized by problem and difficulty.
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/by-adya/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0136-single-number](https://github.com/by-adya/LeetCode-Solutions/tree/master/0136-single-number) |
+| [0485-max-consecutive-ones](https://github.com/by-adya/LeetCode-Solutions/tree/master/0485-max-consecutive-ones) |
 ## Two Pointers
 |  |
 | ------- |
